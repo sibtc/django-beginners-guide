@@ -74,3 +74,6 @@ If you're new to Django, start by:
 - Reading the existing views in `views.py`
 - Exploring the templates in `templates/`
 - Following the flow from URL → View → Template
+## Developer Notes
+
+This guide is very helpful for beginners. I added some notes to help understand the folder structure better.
