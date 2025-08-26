@@ -4,6 +4,8 @@ import sys
 
 if __name__ == "__main__":
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "myproject.settings")
+    i = 0
+    i = 0
     # Example Database Password
     db_password = "htwhtrhthtrhwr"
     # Example AWS Secret Access Key
